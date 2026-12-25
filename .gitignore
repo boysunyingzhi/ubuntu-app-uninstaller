@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.idea/
+.vscode/
+*.log
+*.bak
+*.deb
+*.AppImage
+*.desktop
+install.json
+removed.json
+*.zip
+*.tar.gz
+*.png
+!assets/preview.png
