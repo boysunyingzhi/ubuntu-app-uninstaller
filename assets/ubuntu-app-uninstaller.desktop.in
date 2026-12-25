@@ -1,0 +1,16 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Ubuntu 软件卸载器
+GenericName=软件管理工具
+Comment=批量更新和卸载软件，查看关联文件和卸载残留
+Keywords=Ubuntu;软件;卸载;卸载器;软件卸载器;应用;管理;软件更新;更新;残留;DEB;APT;Snap;Uninstaller;
+TryExec=@BINARY@
+Exec=@COMMAND@
+Icon=@ICON@
+StartupWMClass=ubuntu-app-uninstaller
+Terminal=false
+Categories=System;
+NoDisplay=false
+Hidden=false
+StartupNotify=true
